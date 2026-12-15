@@ -1,12 +1,14 @@
-[![Maneet Singh · Robot Learning and Physical AI · Watch the AgiBot G2 demo](./lift.svg)](https://youtu.be/Q4Gk5E1mO2U)
+[![Maneet Singh · Robot Learning and Physical AI · Watch my first sim-to-real experiment on the AgiBot G2](./lift.svg)](https://www.youtube.com/watch?v=Q4Gk5E1mO2U)
 
-## AgiBot G2 · Two hands, one bin
+## Teaching humanoids to work on the factory floor
 
-**Can a humanoid lift a bin 20 cm and keep it level when the scene changes?** That’s the task behind my master’s thesis at PIA Automation in Amberg, Germany.
+[**▶ Watch my first sim-to-real experiment**](https://www.youtube.com/watch?v=Q4Gk5E1mO2U) · **AgiBot G2** · **π0.5**
 
-I calibrate the cameras and custom grippers on the real G2, recreate the setup in Isaac Sim and generate demonstrations with both arms. I compare π0.5, GR00T, ACT and iDP3 on the same grasping task, then test how well the learned motions transfer to hardware.
+I trained π0.5 for **20,000 steps** using just **150 demonstrations** generated in Isaac Sim. Then I transferred the policy directly to the real AgiBot G2 to test a two-handed bin lift.
 
-[**▶ Watch demo**](https://youtu.be/Q4Gk5E1mO2U) · [**GitHub**](https://github.com/maneett18-singh/Sim-to-real-humanoid-agibotg2) · [LinkedIn](https://www.linkedin.com/in/maneett/)
+At PIA Automation in Amberg, Germany, my master’s thesis focuses on giving humanoids the skills to handle different industrial bins as factory layouts and picking conditions change. My goal is to help manufacturers introduce new tasks with less manual robot programming and less time spent testing on the shop floor.
+
+[**GitHub**](https://github.com/maneett18-singh/Sim-to-real-humanoid-agibotg2) · [LinkedIn](https://www.linkedin.com/in/maneett/)
 
 ## Robotics projects
 
