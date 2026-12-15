@@ -1,0 +1,40 @@
+<svg xmlns:xlink="http://www.w3.org/1999/xlink" xmlns="http://www.w3.org/2000/svg" width="1120" height="340" viewBox="0 0 1120 340">
+<title>Maneet Singh — Robot Learning and Physical AI</title>
+<defs>
+<linearGradient id="bg"><stop stop-color="#08111f"/><stop offset="1" stop-color="#143350"/></linearGradient>
+<linearGradient id="shell" x2="0.35" y2="1"><stop stop-color="white"/><stop offset=".6" stop-color="#bdd6e9"/><stop offset="1" stop-color="#6587a7"/></linearGradient>
+<pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" stroke="#548fba" opacity=".23" fill="none"/></pattern>
+<g id="arm" stroke="#081524" stroke-width="4">
+<circle cx="111" cy="142" r="32" fill="#456582"/>
+<path d="M92 121Q130 91 146 140L159 208L116 215L98 156Z" fill="url(#shell)"/>
+<circle cx="141" cy="213" r="24" fill="#263d57"/>
+<path d="M151 191L173 199L147 269Q122 289 97 261L108 232Z" fill="url(#shell)"/>
+<path d="M109 235L143 250M116 227L147 241" stroke="#6383a1"/>
+<rect x="89" y="235" width="29" height="39" rx="8" fill="#253b52"/>
+<path d="M97 241H81V266H97" stroke="#69f1d0" stroke-width="7" fill="none"/>
+</g></defs>
+<rect width="1120" height="340" rx="18" fill="url(#bg)"/>
+<rect x="560" width="560" height="340" fill="url(#grid)"/>
+<g transform="translate(831 0)">
+<g stroke="#51dacc" fill="none" opacity=".5"><circle cy="176" r="153" stroke-dasharray="2 7" stroke-width="3"/><circle cy="176" r="181" stroke-dasharray="65 18 2 14"/><path d="M-225 176H225M0 10V330" stroke-dasharray="4 10"/></g>
+<rect x="-32" y="76" width="64" height="56" fill="#0b172a"/>
+<path d="M-113 144L-77 113L-40 105H40L77 113L113 144L62 257H-62Z" stroke="#091726" stroke-width="5" fill="url(#shell)"/>
+<path d="M-63 122L-32 146H32L63 122L42 173H-42Z" fill="#243c55"/>
+<path d="M-16 156H16" stroke="#5df6d4" stroke-width="5"/>
+<rect x="-58" y="28" width="116" height="76" rx="31" fill="url(#shell)" stroke="#071525" stroke-width="4"/>
+<rect x="-51" y="43" width="102" height="47" rx="20" fill="#09182a"/>
+<g fill="#5cfada"><circle cx="-24" cy="66" r="6"/><circle cx="24" cy="66" r="6"/></g>
+<path d="M-94 215H94L82 300H-82Z" fill="#126c71" stroke="#65f4d0" stroke-width="3"/>
+<path d="M-61 230L-56 283H56L61 230ZM-95 221H95" stroke="#32b5a8" stroke-width="3" fill="none"/>
+<rect x="-104" y="201" width="208" height="17" rx="4" fill="#56e3bf"/>
+<use xlink:href="#arm"/><use xlink:href="#arm" transform="scale(-1 1)"/>
+<path d="M201 297V207M193 215L201 205L209 215M188 298H214" stroke="#64f8d7" stroke-width="3" fill="none"/>
+<text transform="translate(231 284) rotate(-90)" fill="#64f8d7" font-size="17" font-family="monospace">20 CM</text></g>
+<g font-family="Arial, sans-serif">
+<text x="54" y="75" fill="#66efd1" font-family="monospace" font-size="19" letter-spacing="3">ROBOT LEARNING / PHYSICAL AI</text>
+<text x="50" y="158" fill="#f3f9ff" font-weight="bold" font-size="74" letter-spacing="-3">Maneet Singh</text>
+<text x="55" y="208" fill="#bdd4ea" font-size="26">Humanoid manipulation · Sim-to-real</text>
+<rect x="55" y="249" width="284" height="49" rx="8" fill="#62efd1"/>
+<path d="M77 265L77 282L91 273Z" fill="#081524"/>
+<text x="106" y="281" font-weight="bold" fill="#081524" font-size="21">Watch the G2 demo</text>
+</g></svg>
